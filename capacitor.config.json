@@ -1,0 +1,8 @@
+{
+  "appId": "com.dilhikaye.app",
+  "appName": "Dil Hikaye",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

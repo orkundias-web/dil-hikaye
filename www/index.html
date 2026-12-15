@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="İngilizce (EN) ve Almanca (DE) için sade, hikâye tabanlı 3 zamanlı dil öğrenme uygulaması.">
+  <meta name="theme-color" content="#0F766E">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Dil Hikâye">
+  <title>Hikâye ile Dil — EN &amp; DE</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icon-192.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&subset=latin-ext&display=swap">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-lang="en">
+  <div class="app-shell">
+    <header class="top-bar" role="banner">
+      <div class="top-bar-row">
+        <button type="button" id="btn-settings" class="lang-badge" aria-haspopup="dialog" aria-controls="settings-modal" aria-expanded="false">
+          <span class="lang-badge-dot" aria-hidden="true"></span>
+          <span id="lang-badge-text">EN • A1</span>
+          <span class="lang-badge-caret" aria-hidden="true">▾</span>
+        </button>
+
+        <nav class="tabs" role="tablist" aria-label="Görünümler">
+          <button type="button" id="tab-study" class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="view-study">Çalış</button>
+          <button type="button" id="tab-book" class="tab-btn" role="tab" aria-selected="false" aria-controls="view-book">Kitap</button>
+        </nav>
+      </div>
+
+      <div class="progress-wrap" aria-label="Günlük ilerleme">
+        <span id="progress-text" class="progress-label">Bugün: 0 / 2</span>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-main" id="main-content">
+      <section id="view-study" class="study-view" role="tabpanel" aria-labelledby="tab-study">
+        <article id="study-card" class="study-card" aria-live="polite"></article>
+        <article id="done-card" class="done-card" hidden></article>
+        <div id="bottom-bar" class="bottom-bar" role="toolbar" aria-label="Kart kontrolleri"></div>
+      </section>
+
+      <section id="view-book" class="book-view" role="tabpanel" aria-labelledby="tab-book" hidden></section>
+    </main>
+  </div>
+
+  <div id="settings-modal" hidden aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

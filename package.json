@@ -1,0 +1,15 @@
+{
+  "name": "dil-hikaye-app",
+  "version": "1.0.0",
+  "description": "Hikâye tabanlı, 3 zamanlı EN/DE dil öğrenme PWA ve Android Capacitor projesi",
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "android:apk": "npx cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}
