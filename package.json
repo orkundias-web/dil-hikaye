@@ -5,11 +5,16 @@
   "scripts": {
     "cap:add": "npx cap add android",
     "cap:sync": "npx cap sync android",
-    "android:apk": "npx cap sync android && cd android && ./gradlew assembleDebug"
+    "android:apk": "npx cap sync android && cd android && ./gradlew assembleDebug",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "dependencies": {
     "@capacitor/android": "^6.0.0",
     "@capacitor/cli": "^6.0.0",
     "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.173.1"
   }
 }
